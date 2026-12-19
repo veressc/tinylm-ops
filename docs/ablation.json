@@ -1,0 +1,26 @@
+{
+  "intact": {
+    "loss": 0.001093018849231674,
+    "perplexity": 1.00109361641203,
+    "token_accuracy": 1.0,
+    "exact_match": 1.0
+  },
+  "without_service": {
+    "loss": 0.598360565214467,
+    "perplexity": 1.8191340028048015,
+    "token_accuracy": 0.8660714285714286,
+    "exact_match": 0.0625
+  },
+  "without_env": {
+    "loss": 0.2364719237773945,
+    "perplexity": 1.2667719889484954,
+    "token_accuracy": 0.9047619047619048,
+    "exact_match": 0.3333333333333333
+  },
+  "without_signal": {
+    "loss": 0.4764494608452613,
+    "perplexity": 1.6103466410881409,
+    "token_accuracy": 0.8601190476190477,
+    "exact_match": 0.020833333333333332
+  }
+}

@@ -1,0 +1,5 @@
+*
+!requirements.txt
+!tinylm/
+!tinylm/*.py
+tinylm/__pycache__/

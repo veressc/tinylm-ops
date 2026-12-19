@@ -1,0 +1,52 @@
+{
+  "active": "91b7b67cf06421695a7b",
+  "previous": null,
+  "training": {
+    "seed": 7,
+    "epochs": 16,
+    "best_epoch": 16,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "parameters": 7950,
+    "numpy": "2.5.5",
+    "data_sha256": "ea889e57c61c2b7e2db856bfb2d877adf2c18bb10b8b16dbcbfeccb03a9ec13d",
+    "reports": {
+      "train": 288,
+      "validation": 48,
+      "test": 48
+    },
+    "training_tokens": 2016
+  },
+  "validation": {
+    "bigram": {
+      "loss": 0.8244690531615521,
+      "perplexity": 2.2806695295306003,
+      "token_accuracy": 0.6547619047619048,
+      "exact_match": 0.0
+    },
+    "tinylm": {
+      "loss": 0.001093018849231674,
+      "perplexity": 1.00109361641203,
+      "token_accuracy": 1.0,
+      "exact_match": 1.0
+    }
+  },
+  "test": {
+    "bigram": {
+      "loss": 0.8244690531615521,
+      "perplexity": 2.2806695295306003,
+      "token_accuracy": 0.6547619047619048,
+      "exact_match": 0.0
+    },
+    "tinylm": {
+      "loss": 0.0010787197146377026,
+      "perplexity": 1.0010793017420117,
+      "token_accuracy": 1.0,
+      "exact_match": 1.0
+    }
+  },
+  "example": {
+    "prompt": "service checkout env prod signal timeout",
+    "completion": "owner commerce inspect traces notify oncall"
+  }
+}
